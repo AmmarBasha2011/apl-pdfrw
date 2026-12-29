@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pdfrw للغة APL
 
 معالجة PDF. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pdfrw`.
